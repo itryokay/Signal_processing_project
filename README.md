@@ -8,7 +8,7 @@ A simple signal processing project to explore and apply concepts.
 - Compare the original signal to the filtered signal
 - Calculate error and report
 
-## Tools used 
+### Tools used 
 
 ## Outcome 
 This project demonstrates the analysis and filtering of noisy signals using basic signal processing techniques. 
